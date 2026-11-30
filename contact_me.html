@@ -25,13 +25,24 @@
 <body>
     <fieldset>
         <form action="https://api.web3forms.com/submit" method="POST">
-  <input type="hidden" name="access_key" value="7496a191-cff6-47ec-8c6e-8c7a20e0b082">
-  <input type="text" name="name" required>
-  <input type="email" name="email" required>
-  <textarea name="message" required></textarea>
-  <button type="submit">Submit</button>
-</form>
-</form>
+            <input type="hidden" name="access_key" value="7496a191-cff6-47ec-8c6e-8c7a20e0b082">
+    
+            <legend>Enter your message here</legend>
+
+            <section>
+            <label for="name" id="your_name">*Your name</label>
+            <input type="text" id="name" placeholder="What is your name?" maxlength="20" required>
+
+            <label for="email" id="your_email">*Your email</label>
+            <input type="text" id="name" placeholder="What is your name?" maxlength="40" required>
+            </section>
+            
+            <section>
+            <textarea name="message" required></textarea>
+            </section>
+            
+            <button type="submit">Submit</button>
+        </form>
     </fieldsest>
 </body>
 </html>

@@ -161,6 +161,23 @@ figure:focus-visible {
     margin-top: -25px;
 }
 
+legend {
+    margin-bottom: 25px
+}
+
+fieldset {
+  width: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 25px;
+}
+
+fieldset section {
+    margin-bottom: 25px
+}
+
 /* Mobile sizing */
 @media only screen and (min-width: 350px) and (max-width: 767px) {
     /* Homepage*/
