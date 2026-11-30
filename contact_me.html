@@ -23,24 +23,29 @@
 </header>
 
 <body>
-    <fieldset>
-        <form action="https://api.web3forms.com/submit" method="POST">
+        <form action="https://api.web3forms.com/submit" method="POST" class="email_form">
+            <fieldset>
             <input type="hidden" name="access_key" value="7496a191-cff6-47ec-8c6e-8c7a20e0b082">
     
-            <legend>Enter your message here</legend>
+            <section>
+            <legend>Enter your message here. All fields are required</legend>
+            </section>
 
             <section>
             <label for="name" id="your_name">*Your name</label>
             <input type="text" id="name" placeholder="What is your name?" maxlength="20" required>
+            </section>
 
-            <label for="email" id="your_email">*Your email</label>
-            <input type="text" id="name" placeholder="What is your name?" maxlength="40" required>
-            </section>
-            
             <section>
-            <textarea name="message" required></textarea>
+            <label for="email" id="your_email">*Your email</label>
+            <input type="text" id="email" placeholder="What is your email?" maxlength="40" required>
             </section>
-            
+
+            <section>
+            <label for="message" id="your_message">*Your message</label>
+            <textarea name="contact" id="message" placeholder="What is your message?" rows="3" cols="40" required></textarea>
+            </section>
+
             <button type="submit">Submit</button>
         </form>
     </fieldsest>
