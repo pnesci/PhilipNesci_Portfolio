@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Piece of Cake</title>
+    <link rel="stylesheet" href="./styles/pieceofcake.css">
+    <script src="./javascript/pieceofcake.js" defer></script>
+</head>
+
+<body>
+    <header>
+            <figure>
+                    <img src="./images/piece_of_cake_logo.png">
+            </figure>
+
+              <aside>
+                <p id="sidebarText">Not sure if your recipe is healthy?</p>
+                <button id="HealthCanada"><a href="https://www.canada.ca/en/health-canada/services/technical-documents-labelling-requirements/table-daily-values/nutrition-labelling.html" target="_blank">Visit Health Canada here</a></button>
+            </aside>
+    </header>
+
+    <main>
+    <p id="title">Welcome to Piece of Cake!</p>
+    <p id="subtitle">Use this website to find recipes.</p>
+
+    <div class="search">
+        <input type="text" id="searchInput" placeholder="Enter your favourite food here" maxlength="25">
+        <button id="searchButton">Search</button>
+    </div>
+
+    <div id="results"></div>
+    
+    </main>
+
+    <footer>
+        <p>© Piece of Cake 2026 — Made with <a href="https://spoonacular.com/food-api" target="_blank" id="hyperlink">Spoonacular API</a></p>
+    </footer>
+</body>
+
+</html>

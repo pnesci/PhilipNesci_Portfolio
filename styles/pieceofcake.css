@@ -1,0 +1,275 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Container for logo and sidebar */
+header {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+/* Logo */
+figure {
+    animation: fadeIn 1.5s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+    align-self: left;
+    height: 100px;
+    width: 100px
+}
+
+/* Sidebar */
+aside {
+    border: 2px solid #a53b3b;
+    border-radius: 10px;
+    padding: 10px;
+    height: 100px;
+}
+
+#sidebarText {
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: #155F07;
+}
+
+/* Health Canada button */
+#HealthCanada {
+    background-color: #590ea4;
+    width: 200px;
+    border-radius: 70px;
+    margin-left: 70px;
+}
+
+/* Health Canada link */
+#HealthCanada a {
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* Health Canada hover animation with mouse */
+#HealthCanada:hover{
+    transform: scale(1.05);
+    background-color: #0e2ca4;
+    cursor: pointer;
+}
+
+/* Accessible Health Canada hover animation with tab key */
+#HealthCanada:focus-visible {
+    transform: scale(1.05);
+    background-color: #0e2ca4;
+    cursor: pointer;
+}
+
+/* Recipe and Spoonacular hyperlinks */
+#hyperlink {
+    font-family: "Montserrat", sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    color: #0e2ca4;
+}
+
+/* Recipes and Spoonacular hyperlinks visited */
+#hyperlink:visited {
+    color: #590ea4;
+}
+
+#hyperlink:hover{
+    cursor: pointer;
+}
+
+/* Animation for logo */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Title */
+#title {
+    font-family: "Montserrat", sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+    color: #155F07;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;  
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+/* Subtitle */
+#subtitle {
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    font-weight: 300;
+    color: #590ea4;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;  
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+/* Search bar container */
+/* Search bar looks through https://spoonacular.com/food-api/docs#Search-Recipes-Complex with API key in Javascript */
+.search {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+/* Search bar */
+#searchInput {
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    width: 325px;
+    border: 3px solid #000000;
+    border-radius: 50px;
+    margin-right: 12px;
+    padding-left: 12px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+}
+
+/* Search bar default text */
+#searchInput::placeholder {
+    color: #000000;
+    opacity: 1;
+}
+
+/* Search bar animation on click */
+#searchInput:focus {
+    border: 3px solid#0e2ca4;
+    color: #000000;
+}
+
+/* Accessible search bar animation on tab */
+#searchInput:focus-visible {
+    border: 3px solid#0e2ca4;
+    color: #000000;
+}
+
+/* Search button */
+#searchButton {
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: #ffffff;
+    background-color: #155F07;
+    width: 100px;
+    border: 3px solid #000000;
+    border-radius: 50px;
+    margin-right: 20px;
+}
+
+/* Search bar animation on hover */
+#searchButton:hover {
+    background-color: #0e2ca4;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+/* Accessible search bar animation on tab */
+#searchButton:focus-visible {
+    background-color: #0e2ca4;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+/* Recipe results from Spoonacular. Uses https://spoonacular.com/food-api/docs#Get-Recipe-Information */
+/* The daily quota is 50 points. See https://spoonacular.com/food-api/pricing */
+#results {
+    flex: 1;
+    display: flex;
+    justify-content: center; /* Centers horizontally */
+    align-items: center;
+    gap: 15px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+/* Recipe name */
+#recipe-name {
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: #155F07;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+/* Recipe image */
+#recipe-image {
+    max-width: 100px;
+    max-height: 300px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+/* Recipe image animation on hover */
+#recipe-image:hover {
+    transform: scale(1.05);
+}
+
+/* Recipe nutrients */
+.nutrient {
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    font-style: italic;
+    color: #0e2ca4;
+    row-gap: 0;
+}
+
+/* Recipe nutrients animation on hover */
+.nutrient:hover {
+    text-decoration: underline;
+    text-decoration-color: #000000;
+    font-weight: 700;
+}
+
+/* Recipe nutrient amounts */
+.amount {
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    font-weight: 300;
+    color: #000000;
+    row-gap: 0px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+/* Recipe nutrient amounts */
+#source {
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: #000000;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-top: auto;
+    font-family: "Montserrat", sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    font-style: italic;
+}
+
+footer a {
+    font-size: 15x;
+}

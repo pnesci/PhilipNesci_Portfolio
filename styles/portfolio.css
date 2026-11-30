@@ -1,0 +1,245 @@
+header {
+    display: flex;
+    align-items: top;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+#logo {
+    width: 90px;
+}
+
+/* Navigation bar */
+ul {
+    font-family: 'KoHo', sans-serif;
+    font-size: 16px;
+    color: #25408f;
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+    padding-right: 10px;
+}
+
+li {
+    font-size: 24px;
+    display: flex;
+}
+
+nav li a {
+    display: inline-block;
+    text-decoration: none;
+    color: #25408f;
+    transition: transform 0.5s ease-out
+}
+
+a:hover {
+    color: #000000;
+    transform: scale(1.06);
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-decoration-color: #046736;
+}
+
+a:focus-visible{
+    outline: 2px solid #000000;
+    outline-offset: 2px;
+    border-radius: 10px;
+    color: #000000;
+    transform: scale(1.06)
+}
+
+a[aria-current="page"] {
+    color: #046736;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Hero section */
+.hero_section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 10px;
+}
+
+#title {
+    font-family: 'KoHo', sans-serif;
+    font-size: 50px;
+    font-weight: bold;
+    color: #25408f;
+    margin: 5px;
+}
+
+#subtitle {
+    font-family: 'KoHo', sans-serif;
+    font-size: 22px;
+    color: #046736;
+    margin: 5px;
+}
+
+#tagline {
+    font-family: 'KoHo', sans-serif;
+    font-size: 16px;
+    font-style: italic;
+    color: #000000;
+    margin: 10px;
+}
+
+/* Portfolio */
+.portfolio {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: center;
+    gap: 10px;
+}
+
+figure img {
+    width: auto;
+    height: 220px;
+    object-fit: contain
+}
+
+figure:focus-visible {
+    transform: scale(1.06);
+    outline: 2px solid #25408f;
+    outline-offset: 7px;
+    transition: transform 0.2s ease;
+}
+
+#image_title{
+    font-size: 20px;
+    font-weight: bold;
+    color: #25408f;
+}
+
+#image_subtitle{
+    font-size: 18px;
+    color: #046736;
+    margin-bottom: 10px;
+}
+
+#image_description {
+    font-size: 16px;
+    font-style: italic;
+    color: #000000;
+}
+
+.resume {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+
+.resume iframe {
+    display: flex;
+    width: 95vw;
+    height: 100vh;
+    margin-top: 10px;
+}
+
+/* About me */
+.biography {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-content: center;
+    margin-top: 15px;
+}
+
+#self_portrait {
+    width: 50%; 
+    height: 100%;
+    border-radius: 20px;
+}
+
+.summary {
+    font-family: 'KoHo', sans-serif;
+    font-size: 20px;
+    color: #000000;
+    text-wrap: balance;
+    max-width: 750px;
+    margin-top: -25px;
+}
+
+/* Mobile sizing */
+@media only screen and (min-width: 350px) and (max-width: 767px) {
+    /* Homepage*/
+    #logo {
+    height: 50px;
+    width: auto;
+    }
+
+    nav {
+    flex-direction: row;
+    }
+
+    li {
+    font-size: 12px;
+    }
+
+    #title {
+    font-size: 24px;
+    }
+
+    #subtitle {
+    font-size: 20px;
+    }
+
+    #tagline {
+    font-size: 16px;
+    }
+
+    .portfolio {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    justify-content: center;
+    }
+
+    .portfolio img {
+    width: 95vw;
+    height: auto;
+    }
+
+    #image_title {
+    font-size: 16px;
+    }
+
+    #image_subtitle {
+    font-size: 14px;
+    }
+
+    #image_description {
+    font-size: 12px;
+    }
+
+    /* Resume */
+    #resume {
+    display: flex;
+    flex-direction: column;
+    margin-top: 10px;
+    width: 100%;
+    max-width: 100%;
+    }
+
+    iframe {
+    width: 100%;
+    max-width: 100%;
+    height: 50svh;
+    }
+
+    /* About me */
+    #biography {
+    display: flex;
+    }
+
+    #self_portrait {
+    width: 50%; 
+    max-width: 80%;
+    max-height: 100%;
+    height: auto;
+    }
+
+    .summary {
+    font-size: 12px;
+    }
+}
