@@ -146,6 +146,13 @@ figcaption a:focus {
     padding: 5px;
 }
 
+figcaption a:visited {
+    font-family: 'KoHo', sans-serif;
+    font-size: 16px;
+    color: #046736;
+    font-weight: bold;
+}
+
 /* My resume */
 #resume {
     display: flex;
