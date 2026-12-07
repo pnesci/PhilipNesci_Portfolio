@@ -26,14 +26,14 @@ li {
     display: flex;
 }
 
-nav li a {
+li a {
     display: inline-block;
     text-decoration: none;
     color: #25408f;
     transition: transform 0.5s ease-out
 }
 
-a:hover {
+li a:hover {
     color: #000000;
     transform: scale(1.06);
     text-decoration: underline;
@@ -41,7 +41,7 @@ a:hover {
     text-decoration-color: #046736;
 }
 
-a:focus-visible{
+li a:focus {
     outline: 2px solid #000000;
     outline-offset: 2px;
     border-radius: 12px;
@@ -50,7 +50,7 @@ a:focus-visible{
     transform: scale(1.06)
 }
 
-a[aria-current="page"] {
+li a[aria-current="page"] {
     color: #046736;
     font-weight: bold;
     text-decoration: none;
@@ -102,31 +102,51 @@ figure img {
     margin-bottom: 10px;
 }
 
-figure:focus-visible {
-    transform: scale(1.06);
-    outline: 2px solid #25408f;
-    outline-offset: 7px;
-    transition: transform 0.2s ease;
-}
-
 .image_title{
+    font-family: 'KoHo', sans-serif;
     font-size: 20px;
     font-weight: bold;
     color: #25408f;
 }
 
 .image_subtitle{
+    font-family: 'KoHo', sans-serif;
     font-size: 18px;
     color: #046736;
     margin-bottom: 10px;
 }
 
 .image_description {
+    font-family: 'KoHo', sans-serif;
     font-size: 16px;
     font-style: italic;
     color: #000000;
 }
 
+figcaption a {
+    font-family: 'KoHo', sans-serif;
+    font-size: 16px;
+    color: #25408f;
+}
+
+figcaption a:hover {
+    font-family: 'KoHo', sans-serif;
+    color: #000000;
+    font-size: 20px;
+    transform: scale(1.06);
+    text-decoration: underline;
+}
+
+figcaption a:focus {
+    font-family: 'KoHo', sans-serif;
+    font-size: 18px;
+    color: #000000;
+    outline: 2px solid #000000;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+/* My resume */
 #resume {
     display: flex;
     flex-direction: column;
@@ -148,7 +168,7 @@ figure:focus-visible {
 
 #resume_download:hover {
     color: #000000;
-    transform: scale(1.06);
+    font-weight: bold;
     text-decoration: underline;
     text-decoration-thickness: 2px;
     text-decoration-color: #046736;
