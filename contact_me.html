@@ -28,7 +28,7 @@
             <input type="hidden" name="access_key" value="7496a191-cff6-47ec-8c6e-8c7a20e0b082">
     
             <section>
-            <legend>Enter your message here. All fields are required</legend>
+            <legend>Enter your message here. All fields are required.</legend>
             </section>
 
             <section>
@@ -43,10 +43,10 @@
 
             <section>
             <label for="message" id="your_message">*Your message</label>
-            <textarea name="contact" id="message" name="Sender's Message" placeholder="What is your message?" rows="3" cols="40" required></textarea>
+            <textarea name="contact" id="message" name="Sender's Message" placeholder="What is your message?" rows=3 maxlength="135" required></textarea>
             </section>
 
-            <button type="submit">Submit</button>
+            <button type="submit" id="submit_message">Submit</button>
         </fieldset>
     </form>
 </body>

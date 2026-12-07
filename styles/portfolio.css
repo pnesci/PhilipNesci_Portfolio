@@ -44,7 +44,8 @@ a:hover {
 a:focus-visible{
     outline: 2px solid #000000;
     outline-offset: 2px;
-    border-radius: 10px;
+    border-radius: 12px;
+    padding: 5px;
     color: #000000;
     transform: scale(1.06)
 }
@@ -97,7 +98,8 @@ a[aria-current="page"] {
 figure img {
     width: auto;
     height: 220px;
-    object-fit: contain
+    object-fit: contain;
+    margin-bottom: 10px;
 }
 
 figure:focus-visible {
@@ -107,19 +109,19 @@ figure:focus-visible {
     transition: transform 0.2s ease;
 }
 
-#image_title{
+.image_title{
     font-size: 20px;
     font-weight: bold;
     color: #25408f;
 }
 
-#image_subtitle{
+.image_subtitle{
     font-size: 18px;
     color: #046736;
     margin-bottom: 10px;
 }
 
-#image_description {
+.image_description {
     font-size: 16px;
     font-style: italic;
     color: #000000;
@@ -134,16 +136,31 @@ figure:focus-visible {
 #resume_file {
     display: flex;
     margin-top: 10px;
-    width: 75vw;
+    width: 50vw;
     height: 100vh;
+}
+
+#resume_download {
+    font-family: 'KoHo', sans-serif;
+    font-size: 16px;
+    color: #25408f;
+    }
+
+#resume_download:hover {
+    color: #000000;
+    transform: scale(1.06);
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-decoration-color: #046736;
 }
 
 /* About me */
 .biography {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    justify-content: center;
+    justify-items: center; 
     margin-top: 15px;
+    margin-right: 15px;
 }
 
 #self_portrait {
@@ -168,8 +185,10 @@ figure:focus-visible {
   align-items: center;
 }
 
+/* Contact me */
 fieldset {
   width: 550px;
+  margin: 15px;
 }
 
 legend {
@@ -200,6 +219,11 @@ input[type="text"] {
     height: 30px;
     width: 300px;
     padding-left: 10px;
+    font-family: 'KoHo', sans-serif;
+    font-size: 12px;
+    color: #000000;
+    border-radius: 5px;
+    outline: #000000;
 }
 
 input[type="text"]::placeholder {
@@ -209,10 +233,56 @@ input[type="text"]::placeholder {
     font-size: 16px;
 }
 
+input[type="text"]:focus {
+    background-color: #FFFF00;
+    outline: 2px solid #25408f;
+}
+
 textarea {
     height: 50px;
     width: 300px;
     padding-left: 10px;
+    border-radius: 5px;
+    outline: #000000;
+    font-family: 'KoHo', sans-serif;
+    color: #000000;
+    font-size: 12px;
+}
+
+textarea::placeholder {
+    font-family: 'KoHo', sans-serif;
+    color: #000000;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+textarea:focus {
+    background-color: #FFFF00;
+    outline: 2px solid #25408f;
+}
+
+#submit_message {
+    font-family: 'KoHo', sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: #25408f;
+    border-radius: 50px;
+    padding: 10px 15px;
+}
+
+#submit_message:focus {
+    background-color: #046736;
+    outline: 2px solid #25408f;
+    transform: scale(1.06);
+    font-size: 30px;
+}
+
+#submit_message:hover {
+    background-color: #046736;
+    outline: 2px solid #25408f;
+    transform: scale(1.06);
+    font-size: 30px;
 }
 
 /* Mobile sizing */
@@ -250,19 +320,24 @@ textarea {
     }
 
     .portfolio img {
-    width: 95vw;
+    width: 95%;
     height: auto;
     }
 
-    #image_title {
+    #cake {
+        width: 95svw;
+        height: auto;
+    }
+
+    .image_title {
     font-size: 16px;
     }
 
-    #image_subtitle {
+    .image_subtitle {
     font-size: 14px;
     }
 
-    #image_description {
+    .image_description {
     font-size: 12px;
     }
 
@@ -285,5 +360,28 @@ textarea {
     .summary {
     text-wrap: balance;
     font-size: 15px;
+    }
+
+    /* Contact me */
+    fieldset {
+    max-width: 70vw;
+    height: auto;
+    margin: 15px;
+    }
+
+    input[type="text"] {
+    font-size: 18px;
+    }
+
+    input[type="text"]::placeholder {
+    font-size: 20px;
+    }
+
+    textarea {
+    font-size: 18px;
+    }
+
+    textarea::placeholder {
+    font-size: 20px;
     }
 }
