@@ -123,13 +123,13 @@ figure img {
     color: #000000;
 }
 
-figcaption a {
+.image_link {
     font-family: 'KoHo', sans-serif;
     font-size: 16px;
     color: #25408f;
 }
 
-figcaption a:hover {
+.image_link:hover {
     font-family: 'KoHo', sans-serif;
     color: #000000;
     font-size: 20px;
@@ -137,7 +137,7 @@ figcaption a:hover {
     text-decoration: underline;
 }
 
-figcaption a:focus {
+.image_link:focus {
     font-family: 'KoHo', sans-serif;
     font-size: 18px;
     color: #000000;
@@ -146,7 +146,7 @@ figcaption a:focus {
     padding: 5px;
 }
 
-figcaption a:visited {
+.image_link:visited {
     font-family: 'KoHo', sans-serif;
     font-size: 16px;
     color: #046736;
