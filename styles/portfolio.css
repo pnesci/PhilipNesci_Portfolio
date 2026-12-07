@@ -146,13 +146,6 @@ figure img {
     padding: 5px;
 }
 
-.image_link:visited {
-    font-family: 'KoHo', sans-serif;
-    font-size: 16px;
-    color: #046736;
-    font-weight: bold;
-}
-
 /* My resume */
 #resume {
     display: flex;
