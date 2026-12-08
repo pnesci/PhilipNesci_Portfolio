@@ -33,12 +33,12 @@
 
             <section>
             <label for="name" id="your_name">*Your name</label>
-            <input type="text" id="name" name="Sender" placeholder="What is your name?" maxlength="20" required>
+            <input type="text" id="name" name="Sender" placeholder="What is your name?" pattern="[A-Za-z]+" maxlength="20" required>
             </section>
 
             <section>
             <label for="email" id="your_email">*Your email</label>
-            <input type="text" id="email" name="Email Address" placeholder="What is your email?" maxlength="40" required>
+            <input type="email" id="email" name="Email Address" placeholder="What is your email?" pattern="[^@\s]+@[a-zA-Z0-9\-]+\.com" maxlength="40" required>
             </section>
 
             <section>
